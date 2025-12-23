@@ -31,7 +31,63 @@
     "viewDetails": "Подробнее",
     "liveDemo": "Демо",
     "sourceCode": "Исходный Код",
-    "technologies": "Использованные Технологии"
+    "technologies": "Использованные Технологии",
+    "items": [
+      {
+        "id": 1,
+        "title": "AgroYordam",
+        "description": "AI-помощник для фермеров и садоводов. Предоставляет интеллектуальные рекомендации по управлению урожаем, борьбе с вредителями и передовым методам сельского хозяйства.",
+        "technologies": ["HTML5", "CSS3", "JavaScript", "AI Интеграция"],
+        "category": "AI и Инструменты",
+        "demoUrl": "/projects/AgroYordam.html",
+        "githubUrl": "https://github.com/M-Ali0447/AgroYordam"
+      },
+      {
+        "id": 2,
+        "title": "CleanPro",
+        "description": "Платформа профессиональных клининговых услуг. Закажите уборку дома, обслуживание офиса и специализированные клининговые услуги с легкостью.",
+        "technologies": ["HTML5", "CSS3", "JavaScript", "Бронирование Услуг"],
+        "category": "Услуги",
+        "demoUrl": "#",
+        "githubUrl": "https://github.com/M-Ali0447/CleanPro"
+      },
+      {
+        "id": 3,
+        "title": "ElektroTexnika",
+        "description": "Современная платформа электронной коммерции для электронных устройств и бытовой техники. Каталог продуктов, корзина покупок и безопасная оплата.",
+        "technologies": ["HTML5", "CSS3", "Электронная коммерция"],
+        "category": "Электронная коммерция",
+        "demoUrl": "/projects/elektron-dokon.html",
+        "githubUrl": "https://github.com/M-Ali0447/electron-shop"
+      },
+      {
+        "id": 4,
+        "title": "Synergy",
+        "description": "Система управления образованием для учителей. Просмотр расписания занятий, управление посещаемостью студентов, отслеживание информации о студентах и мониторинг академических успехов на одной платформе.",
+        "technologies": ["HTML5", "CSS3", "JavaScript", "Управление Студентами"],
+        "category": "Образование",
+        "demoUrl": "#",
+        "githubUrl": "https://github.com/M-Ali0447/synergy"
+      },
+      {
+        "id": 5,
+        "title": "Premium Ship Travel",
+        "description": "Платформа бронирования роскошных круизов и яхт. Исследуйте премиальные морские приключения и бронируйте незабываемые морские путешествия.",
+        "technologies": ["HTML5", "CSS3", "Система Бронирования"],
+        "category": "Путешествия и Туризм",
+        "demoUrl": "/projects/ship.html",
+        "githubUrl": "https://github.com/M-Ali0447/ship-site"
+      },
+      {
+        "id": 6,
+        "title": "Event Calendar",
+        "description": "Интерактивная система управления мероприятиями. Создавайте, управляйте и находите местные события с красивым интерфейсом календаря.",
+        "technologies": ["HTML5", "CSS3", "JavaScript", "Calendar API"],
+        "category": "AI и Инструменты",
+        "demoUrl": "/projects/calendar.html",
+        "githubUrl": "https://github.com/M-Ali0447/-"
+      }
+    ]
   },
   "skills": {
     "title": "Навыки и Экспертиза",

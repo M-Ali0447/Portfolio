@@ -31,7 +31,63 @@
     "viewDetails": "Batafsil",
     "liveDemo": "Jonli Demo",
     "sourceCode": "Manba Kod",
-    "technologies": "Ishlatilgan Texnologiyalar"
+    "technologies": "Ishlatilgan Texnologiyalar",
+    "items": [
+      {
+        "id": 1,
+        "title": "AgroYordam",
+        "description": "Dehqonlar va bog'bonlar uchun sun'iy intellekt yordamchisi. Hosil yetishtirish, zararkunandalar nazorati va qishloq xo'jaligi bo'yicha aqlli tavsiyalar beradi.",
+        "technologies": ["HTML5", "CSS3", "JavaScript", "AI Integratsiyasi"],
+        "category": "AI va Vositalar",
+        "demoUrl": "/projects/AgroYordam.html",
+        "githubUrl": "https://github.com/M-Ali0447/AgroYordam"
+      },
+      {
+        "id": 2,
+        "title": "CleanPro",
+        "description": "Professional tozalash xizmatlari platformasi. Uy tozalash, ofis xizmati va maxsus tozalash xizmatlarini oson buyurtma qiling.",
+        "technologies": ["HTML5", "CSS3", "JavaScript", "Xizmat Buyurtmasi"],
+        "category": "Xizmatlar",
+        "demoUrl": "#",
+        "githubUrl": "https://github.com/M-Ali0447/CleanPro"
+      },
+      {
+        "id": 3,
+        "title": "ElektroTexnika",
+        "description": "Elektron qurilmalar va maishiy texnika uchun zamonaviy elektron do'kon platformasi. Mahsulot katalogi, savatcha va xavfsiz to'lov tizimi.",
+        "technologies": ["HTML5", "CSS3", "Elektron tijorat"],
+        "category": "Elektron tijorat",
+        "demoUrl": "/projects/elektron-dokon.html",
+        "githubUrl": "https://github.com/M-Ali0447/electron-shop"
+      },
+      {
+        "id": 4,
+        "title": "Synergy",
+        "description": "O'qituvchilar uchun ta'lim boshqaruv tizimi. Dars jadvallarini ko'rish, talabalar davomatini boshqarish, talaba ma'lumotlarini kuzatish va akademik taraqqiyotni bitta platformada nazorat qilish.",
+        "technologies": ["HTML5", "CSS3", "JavaScript", "Talaba Boshqaruvi"],
+        "category": "Ta'lim",
+        "demoUrl": "#",
+        "githubUrl": "https://github.com/M-Ali0447/synergy"
+      },
+      {
+        "id": 5,
+        "title": "Premium Ship Travel",
+        "description": "Hashamatli kruiz va yaxta bron qilish platformasi. Premium dengiz sarguzashtlarini kashf eting va unutilmas dengiz sayohatlarini band qiling.",
+        "technologies": ["HTML5", "CSS3", "Bron Tizimi"],
+        "category": "Sayohat va Turizm",
+        "demoUrl": "/projects/ship.html",
+        "githubUrl": "https://github.com/M-Ali0447/ship-site"
+      },
+      {
+        "id": 6,
+        "title": "Event Calendar",
+        "description": "Interaktiv tadbir boshqaruv tizimi. Mahalliy tadbirlarni yarating, boshqaring va kashf eting go'zal kalendar interfeysi bilan.",
+        "technologies": ["HTML5", "CSS3", "JavaScript", "Kalendar API"],
+        "category": "AI va Vositalar",
+        "demoUrl": "/projects/calendar.html",
+        "githubUrl": "https://github.com/M-Ali0447/-"
+      }
+    ]
   },
   "skills": {
     "title": "Ko'nikmalar va Tajriba",

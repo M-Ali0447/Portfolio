@@ -1,6 +1,6 @@
 'use client';
 
-import { FaHeart, FaGithub, FaTelegram, FaEnvelope } from 'react-icons/fa';
+import { FaGithub, FaTelegram, FaEnvelope } from 'react-icons/fa';
 import { motion } from 'framer-motion';
 
 interface FooterProps {
@@ -76,9 +76,6 @@ export default function Footer({ dictionary }: FooterProps) {
               <span className="text-white font-bold bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
                 {dictionary?.footer?.creatorName}
               </span>
-            </p>
-            <p className="flex items-center justify-center gap-2 text-gray-400 text-sm md:text-base">
-              {dictionary?.footer?.madeWith} <FaHeart className="text-red-500 animate-pulse" />
             </p>
           </motion.div>
 

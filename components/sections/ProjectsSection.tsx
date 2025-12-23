@@ -23,63 +23,8 @@ export default function ProjectsSection({ dictionary }: ProjectsSectionProps) {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: '-100px' });
 
-  // Real projects data
-  const projects: Project[] = [
-    {
-      id: 1,
-      title: 'AgroYordam',
-      description: 'AI-powered assistant for farmers and gardeners. Provides intelligent recommendations for crop management, pest control, and agricultural best practices.',
-      technologies: ['HTML5', 'CSS3', 'JavaScript', 'AI Integration'],
-      category: 'AI & Tools',
-      demoUrl: '/projects/AgroYordam.html',
-      githubUrl: 'https://github.com/M-Ali0447/AgroYordam',
-    },
-    {
-      id: 2,
-      title: 'CleanPro',
-      description: 'Professional cleaning services platform. Book home cleaning, office maintenance, and specialized cleaning services with ease.',
-      technologies: ['HTML5', 'CSS3', 'JavaScript', 'Service Booking'],
-      category: 'Services',
-      demoUrl: '#',
-      githubUrl: 'https://github.com/M-Ali0447/CleanPro',
-    },
-    {
-      id: 3,
-      title: 'ElektroTexnika',
-      description: 'Modern e-commerce platform for electronic devices and appliances. Features product catalog, shopping cart, and secure checkout.',
-      technologies: ['HTML5', 'CSS3', 'E-commerce'],
-      category: 'E-commerce',
-      demoUrl: '/projects/elektron-dokon.html',
-      githubUrl: 'https://github.com/M-Ali0447/electron-shop',
-    },
-    {
-      id: 4,
-      title: "Synergy",
-      description: 'Educational management system for teachers. View class schedules, manage student attendance, track student information, and monitor academic progress in one platform.',
-      technologies: ['HTML5', 'CSS3', 'JavaScript', 'Student Management'],
-      category: 'Education',
-      demoUrl: '#',
-      githubUrl: 'https://github.com/M-Ali0447/synergy',
-    },
-    {
-      id: 5,
-      title: 'Premium Ship Travel',
-      description: 'Luxury cruise and yacht booking platform. Explore premium maritime adventures and book unforgettable sea voyages.',
-      technologies: ['HTML5', 'CSS3', 'Booking System'],
-      category: 'Travel & Tourism',
-      demoUrl: '/projects/ship.html',
-      githubUrl: 'https://github.com/M-Ali0447/ship-site',
-    },
-    {
-      id: 6,
-      title: 'Event Calendar',
-      description: 'Interactive event management system. Create, manage, and discover local events with a beautiful calendar interface.',
-      technologies: ['HTML5', 'CSS3', 'JavaScript', 'Calendar API'],
-      category: 'AI & Tools',
-      demoUrl: '/projects/calendar.html',
-      githubUrl: 'https://github.com/M-Ali0447/-',
-    },
-  ];
+  // Get projects from dictionary
+  const projects: Project[] = dictionary?.projects?.items || [];
 
 
   return (
@@ -156,7 +101,7 @@ export default function ProjectsSection({ dictionary }: ProjectsSectionProps) {
                   <div className="absolute inset-0 bg-gradient-to-t from-blue-900/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-6">
                     <div className="flex items-center gap-2 text-white font-semibold">
                       <FaGithub className="text-xl" />
-                      <span>{dictionary.projects.sourceCode}</span>
+                      <span>{dictionary?.projects?.sourceCode || 'Source Code'}</span>
                     </div>
                   </div>
                 </div>
