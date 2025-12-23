@@ -1,0 +1,92 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "skills": "Skills",
+    "experience": "Experience & Education",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hello, I'm",
+    "name": "Tulkinboyev Muhammadali",
+    "title": "Full-Stack Developer",
+    "subtitle": "Building modern web applications with passion and dedication",
+    "cta": {
+      "projects": "View Projects",
+      "cv": "View GitHub"
+    }
+  },
+  "about": {
+    "title": "About Me",
+    "description": "I'm a passionate full-stack developer with 2 years of experience in modern web technologies. I specialize in creating responsive and user-friendly web applications using Next.js, Node.js, and other cutting-edge technologies. Always eager to learn and grow in the field of web development.",
+    "yearsExperience": "Years Experience",
+    "projectsCompleted": "Projects Completed",
+    "technologiesMastered": "Technologies Learned"
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "subtitle": "Showcasing my latest work",
+    "filterAll": "All",
+    "viewDetails": "View Details",
+    "liveDemo": "Live Demo",
+    "sourceCode": "Source Code",
+    "technologies": "Technologies Used"
+  },
+  "skills": {
+    "title": "Skills & Expertise",
+    "subtitle": "Technologies I work with",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "tools": "Tools & Others"
+    }
+  },
+  "experience": {
+    "title": "Experience & Education",
+    "subtitle": "My professional journey",
+    "work": "Work Experience",
+    "education": "Education",
+    "items": [
+      {
+        "type": "education",
+        "title": "Learning Web Development Fundamentals",
+        "company": "Synergy Education Center",
+        "period": "2024",
+        "description": "Learned the fundamental basics of web development - HTML, CSS, JavaScript essentials. Completed practical exercises on creating user interfaces, styling pages, and implementing simple interactive functions. Finished several small projects during the course."
+      },
+      {
+        "type": "education",
+        "title": "Full-Stack Development Course Completion",
+        "company": "Problem Solving and Full-Scale Projects",
+        "period": "2025",
+        "description": "Successfully completed a full-stack development course. Learned to develop web applications entirely - including frontend, backend, database, and server configuration. Completed several practical projects and gained the ability to demonstrate them in a real environment."
+      },
+      {
+        "type": "work",
+        "title": "Continuous Learning and Project Development",
+        "company": "New Technologies and Practical Experience",
+        "period": "2025 - Present",
+        "description": "After completing the course, I continue to strengthen my knowledge and learn modern methodologies. Every day I study new information, improve my existing projects, and strive to create new ones. I am constantly working to improve my practical skills."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Let's work together",
+    "form": {
+      "name": "Your Name",
+      "email": "Your Email",
+      "phone": "Your Phone Number",
+      "message": "Your Message",
+      "send": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent successfully!",
+      "error": "Failed to send message. Please try again."
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "snowToggle": "Toggle Snow"
+  }
+}

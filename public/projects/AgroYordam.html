@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroYordam - Fermerlar uchun AI yordamchi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="AgroYordam.css">   
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <i class="fas fa-seedling"></i>
+                    AgroYordam
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#muammo">Muammo</a></li>
+                    <li><a href="#qanday">Qanday Ishlaydi</a></li>
+                    <li><a href="#ai-texnologiyalar">AI Texnologiyalar</a></li>
+                    <li><a href="#nega-men">Nega Men?</a></li>
+                    <li><a href="#biznes-modeli">Biznes Modeli</a></li>
+                    <li><a href="#jamoa">Jamoa</a></li>
+                    <li><a href="#yol-xaritasi">Yo'l Xaritasi</a></li>
+                    <li><a href="#mablag">Mablag'</a></li>
+                    <li><a href="#boglanish">Bog'lanish</a></li>
+                </ul>
+                <div class="mobile-menu" id="mobileMenu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+  <!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <h1>AgroYordam - Fermerlar va tomorqa egalari uchun AI yordamchi</h1>
+            <p>Sun'iy intelekt yordamida ekin kasalliklarini aniqlang, sug'orishni optimallashtiring. Katta fermerlar ham, kichik tomorqa egalari ham foydalansa bo'ladi!</p>
+            <a href="#ai-texnologiyalar" class="btn">Batafsil Ma'lumot</a>
+        </div>
+    </div>
+</section>
+
+    <!-- Statistics -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <i class="fas fa-leaf"></i>
+                    <h3>30%</h3>
+                    <p>Hosil yo'qolishi</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-tint"></i>
+                    <h3>40%</h3>
+                    <p>Suv isrofi</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-dollar-sign"></i>
+                    <h3>25%</h3>
+                    <p>Daromad pasayishi</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-users"></i>
+                    <h3>50%</h3>
+                    <p>Texnologiyadan foydalana olmaydi</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Muammo va Yechim -->
+    <section id="muammo">
+        <div class="container">
+            <div class="section-title">
+                <h2>Muammo va Yechim</h2>
+                <p>O'zbekiston fermerlarining asosiy muammolari va bizning innovatsion yechimlarimiz</p>
+            </div>
+            <div class="problems-grid">
+                <div class="problem-card">
+                    <h3><i class="fas fa-bug"></i> Kasalliklar</h3>
+                    <p>O'zbekistonda har yili 30% hosil kasalliklar tufayli yo'qoladi. Fermerlar kasallikni erta aniqlay olmaydi, davolash kechikadi yoki noto'g'ri amalga oshiriladi.</p>
+                    <div class="solution">Yechim: AI orqali telefon kamerasidan kasallikni 95% aniqlikda aniqlash va davolash usulini tavsiya qilish</div>
+                </div>
+                <div class="problem-card">
+                    <h3><i class="fas fa-tint"></i> Suv Isrofi</h3>
+                    <p>Qishloq xo'jaligida sug'orishda 40% suv resurslari isrof bo'ladi. Bu O'rta Osiyoning qurg'oqchilik muammosini yanada kuchaytiradi.</p>
+                    <div class="solution">Yechim: Ob-havo ma'lumotlari va yer namligi asosida aqlli sug'orish tavsiyalari</div>
+                </div>
+                <div class="problem-card">
+                    <h3><i class="fas fa-chart-line"></i> Bozor Ma'lumoti</h3>
+                    <p>Fermerlar bozor narxlari haqida ma'lumot yetishmasligi tufayli o'z mahsulotlarini past narxlarda sotishga majbur bo'lishadi.</p>
+                    <div class="solution">Yechim: Mahalliy bozor narxlari va talab bashorati bilan ta'minlash</div>
+                </div>
+                <div class="problem-card">
+                    <h3><i class="fas fa-mobile-alt"></i> Texnologiya</h3>
+                    <p>Kichik fermerlar smartfondan foydalana olmaydi yoki internet muammosi bor. Zamonaviy texnologiyalardan foydalana olmaslik ularni rivojlanishdan chetda qoldiradi.</p>
+                    <div class="solution">Yechim: SMS orqali ishlaydigan oddiy interfeys - internet bo'lmasa ham ishlaydi</div>
+                </div>
+                <div class="problem-card">
+                    <h3><i class="fas fa-home"></i> Kichik Tomorqa Egalari</h3>
+                    <p>O'z uy tomorqasida ekin yetishtiradigan odamlar ko'pincha kasalliklar va zararkunandalar bilan kurashishda mutaxassislarga murojaat qila olmaydi. Ularning muammolari kichik, ammo muhim.</p>
+                    <div class="solution">Yechim: Oddiy va tushunarli interfeys - har qanday yoshdagi odam osongina foydalana oladi</div>
+                </div>
+                <div class="problem-card">
+                    <h3><i class="fas fa-seedling"></i> Tuproq Unumdorligi</h3>
+                    <p>Ko'pchilik fermerlar tuproq tahlilini o'tkazmaydi, natijada o'g'itlarni noto'g'ri vaqtda va noto'g'ri miqdorda qo'llashadi, bu esa tuproq unumdorligini pasaytiradi.</p>
+                    <div class="solution">Yechim: Tuproq tahlili ma'lumotlarini asosida aniq o'g'it tavsiyalari berish</div>
+                </div>
+                <div class="problem-card">
+                    <h3><i class="fas fa-cloud-sun"></i> Iqlim O'zgarishi</h3>
+                    <p>O'zgaruvchan ob-havo sharoitlari ekinlarning o'sishi va rivojlanishiga salbiy ta'sir ko'rsatmoqda, lekin fermerlar buning oldini olish usullarini bilmaydi.</p>
+                    <div class="solution">Yechim: Aniq ob-havo bashoratlari va iqlim o'zgarishiga moslashish strategiyalarini taklif qilish</div>
+                </div>
+                <div class="problem-card">
+                    <h3><i class="fas fa-money-bill-wave"></i> Moliyaviy Cheklovlar</h3>
+                    <p>Fermerlar ko'pincha zamonaviy uskunalar va sifatli urug'lar sotib olish uchun mablag' yetishmovchiligi bilan kurashishadi, bu esa ularning mahsuldorligiga ta'sir qiladi.</p>
+                    <div class="solution">Yechim: Mikrokreditlar va subsidiyalar haqida ma'lumot berish, moliyaviy rejalashtirishda yordam berish</div>
+                </div>
+                <div class="problem-card">
+                    <h3><i class="fas fa-tractor"></i> Eski Usullar</h3>
+                    <p>Ko'pchilik fermerlar avlodlar davomida o'tib kelgan eski qishloq xo'jaligi usullaridan foydalanadi, bu esa zamonaviy metodlarga nisbatan past samaradorlikka olib keladi.</p>
+                    <div class="solution">Yechim: Zamonaviy qishloq xo'jaligi usullari va innovatsion texnologiyalar haqida o'quv materiallari va amaliy maslahatlar taqdim etish</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Qanday Ishlami -->
+    <section id="qanday" style="background: var(--section-bg);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Qanday Ishlaydi</h2>
+                <p>AgroYordam platformasidan foydalanish 4 ta oddiy qadamdan iborat</p>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Rasm Yuklang</h3>
+                    <p>Ekinning rasmga oling yoki olingan rasmni yuklang</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>AI Tahlil Qiladi</h3>
+                    <p>Sun'iy intelekt 10 soniyada kasallikni aniqlaydi va tahlil qiladi</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Tavsiya Oling</h3>
+                    <p>Davolash usuli, sug'orish rejasi va boshqa maslahatlarni oling</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>SMS Qabul Qiling</h3>
+                    <p>Internet bo'lmasa ham SMS orqali barcha ma'lumotlarni oling</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+         <!-- AI Texnologiyalar -->
+    <section id="ai-texnologiyalar" class="ai-technologies">
+        <div class="container">
+            <div class="section-title">
+                <h2>AI Texnologiyalar</h2>
+                <p>AgroYordam platformasida qo'llaniladigan sun'iy intelekt texnologiyalari</p>
+            </div>
+            
+            <!-- AI Asosiy Ma'lumot -->
+            <div class="ai-showcase">
+                <div class="ai-main-card">
+                    <div class="ai-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="ai-content">
+                        <h3>Smart Diagnosis Model</h3>
+                        <p>Bizning AI modelimiz 50,000+ rasmlardan iborat PlantVillage ma'lumotlar bazasida o'qitilgan. Model 38 xil ekin turidagi 26 xil kasallikni aniqlay oladi. Model Custom CNN arxitekturasiga asoslangan bo'lib, Transfer Learning (ResNet50) usuli bilan mustahkamlangan.</p>
+                        <div class="feature-badge">Hozirgi holat: Tayyorlash jarayonida</div>
+                        <div class="ai-features">
+                            <div class="ai-feature">
+                                <div class="feature-icon">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <div class="feature-text">
+                                    <h4>95% Aniqlik</h4>
+                                    <p>Test ma'lumotlarida 95% aniqlik darajasiga erishishni rejalashtirmoqdamiz</p>
+                                </div>
+                            </div>
+                            <div class="ai-feature">
+                                <div class="feature-icon">
+                                    <i class="fas fa-bolt"></i>
+                                </div>
+                                <div class="feature-text">
+                                    <h4>Tez Tahlil</h4>
+                                    <p>Har bir rasmni 10 soniyadan kam vaqtda tahlil qiladi</p>
+                                </div>
+                            </div>
+                            <div class="ai-feature">
+                                <div class="feature-icon">
+                                    <i class="fas fa-mobile-alt"></i>
+                                </div>
+                                <div class="feature-text">
+                                    <h4>Offline Ishlash</h4>
+                                    <p>Model offline ishlaydi, internet talab qilinmaydi</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ai-stats">
+                    <div class="ai-stat">
+                        <h3>50,000+</h3>
+                        <p>O'qitish rasmlari</p>
+                        <div class="stat-details">
+                            <span>PlantVillage dataset</span>
+                            <span>38 ekin turi</span>
+                        </div>
+                    </div>
+                    <div class="ai-stat">
+                        <h3>26</h3>
+                        <p>Kasallik turlari</p>
+                        <div class="stat-details">
+                            <span>Zamburug' kasalliklari</span>
+                            <span>Zararkunandalar</span>
+                        </div>
+                    </div>
+                    <div class="ai-stat">
+                        <h3>95%</h3>
+                        <p>Aniqlik darajasi</p>
+                        <div class="stat-details">
+                            <span>Test ma'lumotlari</span>
+                            <span>CNN model</span>
+                        </div>
+                    </div>
+                    <div class="ai-stat">
+                        <h3>10s</h3>
+                        <p>Tahlil vaqti</p>
+                        <div class="stat-details">
+                            <span>Mobil qurilma</span>
+                            <span>Real vaqt rejimi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Model Architecture Cards - Bir qator qilib joylashtirildi -->
+            <div class="model-arch-section" style="margin: 5rem 0;">
+                            <!-- Faqat CNN Arxitektura va Transfer Learning cardlari qoldirildi -->
+            <div class="all-tech-cards" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; margin-bottom: 4rem;">
+                <!-- CNN Arxitektura -->
+                <div class="tech-card" style="background: var(--card-bg); border-radius: 15px; padding: 2rem; box-shadow: var(--shadow); transition: transform 0.3s; border-top: 5px solid var(--accent);">
+                    <h3 style="color: var(--text); margin-bottom: 1rem; font-size: 1.4rem;">CNN Arxitektura</h3>
+                    <p style="color: var(--text-light); margin-bottom: 1.5rem; line-height: 1.6;">Custom Convolutional Neural Network asosida qurilgan 6 qatlamli tarmoqni yaratmoqchiman</p>
+                    <ul style="list-style: none; color: var(--text-light);">
+                        <li style="margin-bottom: 0.5rem; padding-left: 1.5rem; position: relative;">• 4 ta konvolutsion qatlam (Conv2D)</li>
+                        <li style="margin-bottom: 0.5rem; padding-left: 1.5rem; position: relative;">• MaxPooling va BatchNormalization</li>
+                        <li style="margin-bottom: 0.5rem; padding-left: 1.5rem; position: relative;">• Dropout qatlamlari (25% va 50%)</li>
+                        <li style="margin-bottom: 0.5rem; padding-left: 1.5rem; position: relative;">• Fully Connected qatlamlar</li>
+                        <li style="padding-left: 1.5rem; position: relative;">• Softmax chiqish qatlami</li>
+                    </ul>
+                </div>
+
+                <!-- Transfer Learning -->
+                <div class="tech-card" style="background: var(--card-bg); border-radius: 15px; padding: 2rem; box-shadow: var(--shadow); transition: transform 0.3s; border-top: 5px solid var(--accent);">
+                    <h3 style="color: var(--text); margin-bottom: 1rem; font-size: 1.4rem;">Transfer Learning</h3>
+                    <p style="color: var(--text-light); margin-bottom: 1.5rem; line-height: 1.6;">ResNet50 modeli asosida Transfer Learning usuli qo'llaniladi</p>
+                    <ul style="list-style: none; color: var(--text-light);">
+                        <li style="margin-bottom: 0.5rem; padding-left: 1.5rem; position: relative;">• ResNet50 - pre-trained ImageNet model</li>
+                        <li style="margin-bottom: 0.5rem; padding-left: 1.5rem; position: relative;">• Fine-tuning - oxirgi qatlamlar moslashtirilgan</li>
+                        <li style="margin-bottom: 0.5rem; padding-left: 1.5rem; position: relative;">• Feature Extraction - 2048 ta xususiyat</li>
+                        <li style="padding-left: 1.5rem; position: relative;">• Custom Classifier - 38 ta ekin turi uchun</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <!-- Texnologiya Stack -->
+            <div class="tech-stack-section" style="background: var(--section-bg); border-radius: 15px; padding: 3rem; margin: 4rem 0;">
+                <h3 style="text-align: center; margin-bottom: 2rem; color: var(--accent); font-size: 2rem;">Texnologiya Stack</h3>
+                <p style="text-align: center; color: var(--text-light); margin-bottom: 2rem; font-size: 1.1rem;">
+                    Modelni yaratish va ishlatishda qo'llanilgan asosiy texnologiyalar
+                </p>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem;">
+                    <div style="text-align: center; padding: 1.5rem;">
+                        <i class="fas fa-cogs" style="font-size: 2.5rem; color: var(--accent); margin-bottom: 1rem;"></i>
+                        <h4 style="color: var(--text); margin-bottom: 0.5rem;">TensorFlow 2.x</h4>
+                        <p style="color: var(--text-light);">Asosiy framework</p>
+                    </div>
+                    <div style="text-align: center; padding: 1.5rem;">
+                        <i class="fas fa-layer-group" style="font-size: 2.5rem; color: var(--accent); margin-bottom: 1rem;"></i>
+                        <h4 style="color: var(--text); margin-bottom: 0.5rem;">Keras</h4>
+                        <p style="color: var(--text-light);">Yuqori daraja API</p>
+                    </div>
+                    <div style="text-align: center; padding: 1.5rem;">
+                        <i class="fas fa-eye" style="font-size: 2.5rem; color: var(--accent); margin-bottom: 1rem;"></i>
+                        <h4 style="color: var(--text); margin-bottom: 0.5rem;">OpenCV</h4>
+                        <p style="color: var(--text-light);">Rasm qayta ishlash</p>
+                    </div>
+                    <div style="text-align: center; padding: 1.5rem;">
+                        <i class="fas fa-mobile" style="font-size: 2.5rem; color: var(--accent); margin-bottom: 1rem;"></i>
+                        <h4 style="color: var(--text); margin-bottom: 0.5rem;">TensorFlow Lite</h4>
+                        <p style="color: var(--text-light);">Mobil optimallashtirish</p>
+                    </div>
+                    <div style="text-align: center; padding: 1.5rem;">
+                        <i class="fas fa-calculator" style="font-size: 2.5rem; color: var(--accent); margin-bottom: 1rem;"></i>
+                        <h4 style="color: var(--text); margin-bottom: 0.5rem;">NumPy</h4>
+                        <p style="color: var(--text-light);">Ma'lumotlar qayta ishlash</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- AI Tech Cards -->
+            <div class="ai-tech-grid">
+                <div class="ai-tech-card">
+                    <div class="tech-header">
+                        <i class="fas fa-robot"></i>
+                        <h3>Machine Learning</h3>
+                    </div>
+                    <p>Bizning model Convolutional Neural Network (CNN) arxitekturasiga asoslangan. TensorFlow va Keras frameworklarida yaratiladi.</p>
+                    <ul>
+                        <li>CNN arxitektura - 95% aniqlik</li>
+                        <li>TensorFlow & Keras - model yaratish</li>
+                        <li>OpenCV - rasmni qayta ishlash</li>
+                        <li>PlantVillage dataset - 50,000+ rasmlar</li>
+                    </ul>
+                </div>
+                <div class="ai-tech-card">
+                    <div class="tech-header">
+                        <i class="fas fa-database"></i>
+                        <h3>Ma'lumotlar Bazasi</h3>
+                    </div>
+                    <p>Modelni o'qitish uchun PlantVillage ma'lumotlar bazasidan foydalaniladi. Ushbu ma'lumotlar bazasi 38 xil ekin turi va 26 xil kasallikni o'z ichiga oladi.</p>
+                    <ul>
+                        <li>PlantVillage dataset - 50,000+ rasmlar</li>
+                        <li>38 xil ekin turi</li>
+                        <li>26 xil kasallik</li>
+                        <li>Har bir kasallik uchun 1000+ rasm</li>
+                    </ul>
+                </div>
+                <div class="ai-tech-card">
+                    <div class="tech-header">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>Mobil Ilova</h3>
+                    </div>
+                    <p>Model mobil qurilmada offline ishlashi uchun optimallashtiriladi. React Native ilova orqali ishlatiladi.</p>
+                    <ul>
+                        <li>React Native - cross-platform</li>
+                        <li>Offline ishlash - internet talab qilinmaydi</li>
+                        <li>TensorFlow Lite - mobil model</li>
+                        <li>O'zbek tilida interfeys</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Eslatma -->
+            <div class="additional-note" style="margin-top: 3rem; text-align: center; font-style: italic; color: var(--text-light); padding: 2rem; background: var(--card-bg); border-radius: 10px; box-shadow: var(--shadow);">
+                <p style="font-size: 1.1rem; margin-bottom: 1rem;">
+                    <strong>Eslatma:</strong> Modelimiz Custom CNN va ResNet50 Transfer Learning kombinatsiyasidan foydalanadi. 
+                    Bu bizga yuqori aniqlik darajasini saqlab, modelni mobil qurilmalarda samarali ishlashini ta'minlaydi.
+                </p>
+                <p style="font-size: 1rem;">
+                    Loyiha hozirda tayyorlash jarayonida bo'lib, AI500! hakatonida ishtirok etmoqda.
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Nega Men? -->
+    <section id="nega-men" class="why-me">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nega Aynan Men?</h2>
+                <p>Nima uchun men ushbu muammoni hal qila olaman</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>AI Tajriba</h3>
+                    <p>3 yillik AI va ma'lumotlar tahlili tajribasiga egaman. TensorFlow, Keras va OpenCV bilan ishlash tajribam bor.</p>
+                </div>
+                <div class="why-card">
+                    <i class="fas fa-seedling"></i>
+                    <h3>Qishloq Xo'jaligi Bilimi</h3>
+                    <p>O'zbekiston qishloq xo'jaligi muammolarini chuqur tushunaman. Fermerlar bilan bevosita aloqada bo'lib, ularning muammolarini bilaman.</p>
+                </div>
+                <div class="why-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Mobil Texnologiyalar</h3>
+                    <p>React Native bilan mobil ilovalar yaratish tajribasiga egaman. Offline ishlaydigan ilovalar yaratish imkoniyatiga egaman.</p>
+                </div>
+                <div class="why-card">
+                    <i class="fas fa-code"></i>
+                    <h3>Full-Stack Rivojlanish</h3>
+                    <p>Frontend va Backend dasturlashda kuchli bilimga egaman. Django, React Native, PostgreSQL texnologiyalarini bilaman.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Biznes Modeli -->
+    <section id="biznes-modeli" class="business-model">
+        <div class="container">
+            <div class="section-title">
+                <h2>Biznes Modeli</h2>
+                <p>AgroYordam loyihasidan qanday foyda olinadi</p>
+            </div>
+            <div class="model-grid">
+                <div class="model-card">
+                    <i class="fas fa-hand-holding-usd"></i>
+                    <h3>Premium Model</h3>
+                    <p>Asosiy xizmatlar bepul, qo'shimcha xizmatlar pullik</p>
+                    <ul>
+                        <li>Kasallik aniqlash - Bepul (kuniga 5 marta)</li>
+                        <li>Asosiy maslahatlar - Bepul</li>
+                        <li>Batafsil tahlil - $2/oy</li>
+                        <li>Shaxsiy konsultatsiya - $5/oy</li>
+                        <li>Cheksiz tahlil - $10/oy</li>
+                        <li>Premium ob-havo bashoratlari - $3/oy</li>
+                    </ul>
+                </div>
+                <div class="model-card">
+                    <i class="fas fa-sms"></i>
+                    <h3>SMS Xizmati</h3>
+                    <p>Fermerlarga SMS orqali xabar yuborish</p>
+                    <ul>
+                        <li>Har bir SMS uchun 50 so'm</li>
+                        <li>O'rtacha 10 SMS/oy foydalanuvchi</li>
+                        <li>Bozor narxlari haqida ma'lumot</li>
+                        <li>Ob-havo bashoratlari</li>
+                        <li>Kasallik ogohlantirishlari</li>
+                        <li>Premium SMS xizmati - $1/oy</li>
+                    </ul>
+                </div>
+                <div class="model-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Hamkorlik</h3>
+                    <p>Qishloq xo'jaligi kompaniyalari bilan hamkorlik</p>
+                    <ul>
+                        <li>O'g'it va urug' kompaniyalari</li>
+                        <li>Qishloq xo'jaligi texnikasi</li>
+                        <li>Banklar va mikromoliya</li>
+                        <li>Davlat subsidiyalari</li>
+                        <li>Tadbirkorlar bilan hamkorlik</li>
+                        <li>Ilmiy tadqiqot markazlari</li>
+                    </ul>
+                </div>
+                <div class="model-card">
+                    <i class="fas fa-home"></i>
+                    <h3>Tomorqa Egalari Uchun</h3>
+                    <p>Kichik tomorqa egalari uchun maxsus tarif rejalari</p>
+                    <ul>
+                        <li>Asosiy xizmatlar - butunlay bepul</li>
+                        <li>Oylik cheklovsiz - $1/oy</li>
+                        <li>Oilaviy tarif - $3/oy (5 tagacha a'zo)</li>
+                        <li>Yillik chegirma - $10/yil</li>
+                    </ul>
+                </div>
+                <div class="model-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Ma'lumotlar Tahlili</h3>
+                    <p>Yig'ilgan ma'lumotlarni tahlil qilish</p>
+                    <ul>
+                        <li>Hududiy kasalliklar xaritasi</li>
+                        <li>Bozor talabi bashorati</li>
+                        <li>Iqlim o'zgarishi ta'siri</li>
+                        <li>Ilmiy tadqiqotlar uchun ma'lumotlar</li>
+                        <li>Davlat organlari uchun hisobotlar</li>
+                        <li>Bozor tahlili xizmatlari</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Jamoa -->
+    <section id="jamoa" class="team">
+        <div class="container">
+            <div class="section-title">
+                <h2>Jamoa</h2>
+                <p>AgroYordam loyihasi orqasidagi mutaxassislar</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <img src="photo_2025-11-27_19-48-30.jpg" alt="Muhammadali To'lqinboyev">
+                    <h3>Muhammadali To'lqinboyev</h3>
+                    <div class="role">Asoschi & Full-Stack Dasturchi</div>
+                    <p>Men Muhammadali To'lqinboyev, 3 yillik dasturlash tajribasiga ega Full-Stack dasturchiman. O'zbekiston qishloq xo'jaligi muammolarini chuqur tushunaman va fermerlar bilan bevosita aloqada bo'lib, ularning muammolarini bilaman. Maqsadim - O'zbekiston fermerlarining hayotini yaxshilash va qishloq xo'jaligini rivojlantirish. Loyihada asosiy texnologiyalarni ishlab chiqishda yordam beraman - AI model, mobil ilova, backend va ma'lumotlar bazasi. Men bu loyihani yaratishda qishloq xo'jaligi sohasidagi mutaxassislar, AI muhandislari va fermerlar bilan hamkorlik qilmoqchiman. Hozirda AI500! hakatonida ishtirok etib, loyihani amalga oshirish uchun zarur bilim va tajribaga ega bo'lish niyatidaman. Mening asosiy kuchli tomonlarim: AI va ma'lumotlar tahlili, mobil ilovalar yaratish, backend va frontend dasturlash.</p>
+                </div>
+            </div>
+            <div class="additional-note">
+                <p>Hozirda loyiha yagona asoschi tomonidan boshqarilmoqda, lekin kelajakda qishloq xo'jaligi mutaxassislari va AI muhandislarini jamoaga qo'shish rejalashtirilgan.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Yo'l Xaritasi -->
+    <section id="yol-xaritasi" style="background: var(--section-bg);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Yo'l Xaritasi</h2>
+                <p>Loyihaning rivojlanish bosqichlari va kelajak rejalari</p>
+            </div>
+            <div class="roadmap-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Hozirgi Bosqich: Prototip</h3>
+                        <ul>
+                            <li>AI model strukturasi</li>
+                            <li>Demo veb-sayt</li>
+                            <li>Dastlabki dizayn</li>
+                            <li>AI500! hakatonida ishtirok</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>1-Hafta: AI Model</h3>
+                        <ul>
+                            <li>TensorFlow modelini yaratish</li>
+                            <li>10 ta asosiy kasallikni aniqlash</li>
+                            <li>Test ma'lumotlari to'plash</li>
+                            <li>Ob-havo API ulash</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>2-Hafta: Mobile Ilova</h3>
+                        <ul>
+                            <li>React Native ilova</li>
+                            <li>SMS gateway ulash</li>
+                            <li>Foydalanuvchi interfeysi</li>
+                            <li>Jamoaviy maslahat moduli</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>3-Hafta: Test Bosqichi</h3>
+                        <ul>
+                            <li>10 ta fermer bilan test</li>
+                            <li>Feedback yig'ish</li>
+                            <li>Takomillashtirish</li>
+                            <li>Final tayyorgarlik</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mablag' Sarflash Rejasi -->
+    <section id="mablag" class="budget">
+        <div class="container">
+            <div class="section-title">
+                <h2>Mablag' Sarflash Rejasi</h2>
+                <p>Loyihani amalga oshirish uchun zarur mablag'lar va ularning taqsimlanishi</p>
+            </div>
+            <div class="budget-grid">
+                <div class="budget-card">
+                    <h3>AI Modelni O'qitish</h3>
+                    <p>50,000+ rasm ma'lumotlar bazasini yuklab olish, GPU server va modelni o'qitish xarajatlari</p>
+                    <div class="budget-amount">$999</div>
+                </div>
+                <div class="budget-card">
+                    <h3>Mobil Ilova</h3>
+                    <p>React Native ilovani ishlab chiqish, test qilish va App Store/Google Play da joylashtirish</p>
+                    <div class="budget-amount">$1499</div>
+                </div>
+                <div class="budget-card">
+                    <h3>Server va Hosting</h3>
+                    <p>Backend server, ma'lumotlar bazasi va AI modelni hosting qilish (6 oy)</p>
+                    <div class="budget-amount">$799</div>
+                </div>
+                <div class="budget-card">
+                    <h3>SMS Xizmati</h3>
+                    <p>Fermerlarga SMS orqali xabar yuborish - 5,000 SMS/oy (har bir SMS 50 so'm)</p>
+                    <div class="budget-amount">$25/oy</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bog'lanish -->
+    <section id="boglanish" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Bog'lanish</h2>
+                <p>AgroYordam jamoasi bilan bog'laning yoki demo so'rov yuboring</p>
+            </div>
+            <div class="contact-info">
+                <p><i class="fas fa-envelope"></i> Email: muhammadalitolqinboyev@gmail.com</p>
+                <p><i class="fab fa-telegram"></i> Telegram: @M_0447</p>
+                <p><i class="fas fa-phone"></i> Telefon: +998 93 124 04 47</p>
+                <p style="margin-top: 2rem;">
+                    <a href="#" class="btn">Demo So'rov Yuborish</a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="contact-info">
+                <p><i class="fas fa-envelope"></i> Email: muhammadalitolqinboyev@gmail.com</p>
+                <p><i class="fab fa-telegram"></i> Telegram: @M_0447</p>
+                <p><i class="fas fa-phone"></i> Telefon: +998 93 124 04 47</p>
+            </div>
+            <p>&copy; 2024 AgroYordam - AI500! Hakaton Loyihasi. Barcha huquqlar himoyalangan.</p>
+            <p>O'zbekiston qishloq xo'jaligini rivojlantirish maqsadida</p>
+        </div>
+    </footer>
+
+    <script src="AgroYordam.js"></script>
+</body>
+</html>

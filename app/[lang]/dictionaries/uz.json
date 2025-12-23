@@ -1,0 +1,92 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "about": "Men haqimda",
+    "projects": "Loyihalar",
+    "skills": "Ko'nikmalar",
+    "experience": "Tajriba va Ta'lim",
+    "contact": "Aloqa"
+  },
+  "hero": {
+    "greeting": "Salom, men",
+    "name": "To'lqinboyev Muhammadali",
+    "title": "Full-Stack Dasturchi",
+    "subtitle": "Zamonaviy veb-ilovalarni ishtiyoq va sadoqat bilan yarataman",
+    "cta": {
+      "projects": "Loyihalarni Ko'rish",
+      "cv": "GitHub"
+    }
+  },
+  "about": {
+    "title": "Men Haqimda",
+    "description": "Men 2 yillik tajribaga ega bo'lgan ishtiyoqli junior full-stack dasturchiman. Next.js, Node.js va boshqa zamonaviy texnologiyalar yordamida responsiv va foydalanuvchilarga qulay veb-ilovalarni yaratishga ixtisoslashganman. Veb-dasturlash sohasida doimo o'rganish va rivojlanishga intiladiganman.",
+    "yearsExperience": "Yillik Tajriba",
+    "projectsCompleted": "Bajarilgan Loyihalar",
+    "technologiesMastered": "O'rganilgan Texnologiyalar"
+  },
+  "projects": {
+    "title": "Tanlangan Loyihalar",
+    "subtitle": "Eng so'nggi ishlarimni ko'rsatish",
+    "filterAll": "Barchasi",
+    "viewDetails": "Batafsil",
+    "liveDemo": "Jonli Demo",
+    "sourceCode": "Manba Kod",
+    "technologies": "Ishlatilgan Texnologiyalar"
+  },
+  "skills": {
+    "title": "Ko'nikmalar va Tajriba",
+    "subtitle": "Men ishlatiladigan texnologiyalar",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "tools": "Vositalar va Boshqalar"
+    }
+  },
+  "experience": {
+    "title": "Tajriba va Ta'lim",
+    "subtitle": "Mening professional sayohatim",
+    "work": "Ish Tajribasi",
+    "education": "Ta'lim",
+    "items": [
+      {
+        "type": "education",
+        "title": "Veb-dasturlash asoslarini o'rganish",
+        "company": "Synergy ta'lim markazi",
+        "period": "2024",
+        "description": "Veb-dasturlashning fundamental asoslarini – HTML, CSS, JavaScript asoslarini o'rgandim. Foydalanuvchi interfeysi yaratish, sahifalarni stilizatsiya qilish va oddiy interaktiv funksiyalarni amalga oshirish bo'yicha amaliy mashg'ulotlar o'tkazdim. Kurs davomida bir qator kichik loyihalarni yakunladim."
+      },
+      {
+        "type": "education",
+        "title": "Full-stack dasturlash kursini tugatish",
+        "company": "Muammolarni yechish va to'liq hajmdagi loyihalar",
+        "period": "2025",
+        "description": "Full-stack dasturlash bo'yicha kursni muvaffaqiyatli tamomladim. Veb-ilovalarni butunlay – frontend, backend, ma'lumotlar bazasi va server sozlamalarini o'z ichiga olgan holda ishlab chiqishni o'rgandim. Bir nechta amaliy loyihalarni yakunlab, ularni real muhitda namoyish etish imkoniyatiga ega bo'ldim."
+      },
+      {
+        "type": "work",
+        "title": "Doimiy o'qish va loyihalarni rivojlantirish",
+        "company": "Yangi texnologiyalar va amaliy tajriba",
+        "period": "2025 - Hozir",
+        "description": "Kursni tugatgandan so'ng, bilimlarimni mustahkamlash va zamonaviy usullarni o'rganishda davom etdim. Har kuni yangi ma'lumotlar o'rganib, mavjud loyihalarimni takomillashtiraman va yangi loyihalarni yaratishga intilaman. Doimiy ravishda amaliy ko'nikmalarimni oshirishga qaratilgan holda ishlayapman."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Bog'lanish",
+    "subtitle": "Keling, birga ishlaymiz",
+    "form": {
+      "name": "Ismingiz",
+      "email": "Emailingiz",
+      "phone": "Telefon Raqamingiz",
+      "message": "Xabaringiz",
+      "send": "Xabar Yuborish",
+      "sending": "Yuborilmoqda...",
+      "success": "Xabar muvaffaqiyatli yuborildi!",
+      "error": "Xabarni yuborib bo'lmadi. Iltimos, qaytadan urinib ko'ring."
+    }
+  },
+  "footer": {
+    "rights": "Barcha huquqlar himoyalangan",
+    "snowToggle": "Qorni Yoqish/O'chirish"
+  }
+}

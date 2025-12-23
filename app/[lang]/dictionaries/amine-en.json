@@ -1,0 +1,267 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "projects": "Projects",
+    "testimonials": "Testimonials",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm Muhammadali",
+    "title": "Full-Stack Web Developer",
+    "description": "I create functional and user-oriented web applications. With expertise in modern web technologies, I transform ideas into reality through clean code and efficient solutions.",
+    "cta_projects": "See My Projects",
+    "cta_hire": "Hire Me",
+    "stats": {
+      "experience": "3+",
+      "experienceLabel": "Years Experience",
+      "projects": "15+",
+      "projectsLabel": "Projects Completed",
+      "satisfaction": "100%",
+      "satisfactionLabel": "Client Satisfaction"
+    }
+  },
+  "drives": {
+    "title": "What Drives Me",
+    "subtitle": "Core competencies that power my work",
+    "languages": {
+      "title": "Languages & Technologies",
+      "items": [
+        "HTML5/CSS3",
+        "JavaScript (ES6+)",
+        "React.js/Next.js",
+        "Node.js/Express",
+        "Python/Django",
+        "Java/Kotlin",
+        "Swift/iOS Dev",
+        "PHP/Laravel",
+        "SQL/NoSQL DB",
+        "Docker/Kubernetes"
+      ]
+    },
+    "education": {
+      "title": "Education & Certifications",
+      "items": [
+        "MSc Computer Science - Stanford University",
+        "UI/UX Professional Certification",
+        "AWS Solutions Architect",
+        "Google UX Design Professional",
+        "Continuous Learning Programs"
+      ]
+    },
+    "achievements": {
+      "title": "Projects & Achievements",
+      "items": [
+        "100+ Completed Projects",
+        "50+ Web Applications",
+        "30+ Mobile Apps",
+        "95% Client Retention Rate",
+        "$2M+ Revenue Generated"
+      ]
+    }
+  },
+  "philosophy": {
+    "title": "Building Meaningful Digital Experiences",
+    "subtitle": "Crafting Digital Excellence",
+    "description": "I specialize in creating intuitive, scalable digital solutions that bridge the gap between user needs and business goals. My approach combines cutting-edge technology with human-centered design principles to deliver exceptional digital experiences.",
+    "principles": {
+      "design": {
+        "title": "User-Centric Design",
+        "description": "Deep understanding of user psychology and behavior patterns"
+      },
+      "performance": {
+        "title": "Performance Optimization",
+        "description": "Lightning-fast, SEO-friendly, and accessible web solutions"
+      },
+      "agile": {
+        "title": "Agile Development",
+        "description": "Iterative processes with continuous testing and improvement"
+      }
+    }
+  },
+  "projects": {
+    "title": "Featured Work",
+    "subtitle": "Showcase of my best projects",
+    "filters": ["All", "Web Design", "E-commerce", "Landing Page"],
+    "viewAll": "View All Projects",
+    "viewAllUrl": "https://github.com/M-Ali0447",
+    "items": [
+      {
+        "id": "agroyordam",
+        "title": "AgroYordam - Agricultural Platform",
+        "category": "Web Design",
+        "description": "Agricultural information platform with responsive design and interactive features",
+        "tech": ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
+        "results": "Clean code, Modern UI",
+        "image": "/projects/agroyordam.jpg",
+        "liveUrl": "#",
+        "githubUrl": "https://github.com/M-Ali0447"
+      },
+      {
+        "id": "events",
+        "title": "Events Management System",
+        "category": "Web Design",
+        "description": "Event management platform with calendar integration and booking functionality",
+        "tech": ["HTML5", "CSS3", "JavaScript", "Calendar.js"],
+        "results": "Interactive calendar, User-friendly interface",
+        "image": "/projects/events.jpg",
+        "liveUrl": "#",
+        "githubUrl": "https://github.com/M-Ali0447"
+      },
+      {
+        "id": "portfolio",
+        "title": "Personal Portfolio Website",
+        "category": "Landing Page",
+        "description": "Modern portfolio website with smooth animations and responsive design",
+        "tech": ["HTML5", "CSS3", "JavaScript", "Animations"],
+        "results": "Professional presentation, Fast loading",
+        "image": "/projects/portfolio.jpg",
+        "liveUrl": "#",
+        "githubUrl": "https://github.com/M-Ali0447"
+      },
+      {
+        "id": "elektron-dokon",
+        "title": "Elektron Do'kon - E-commerce",
+        "category": "E-commerce",
+        "description": "Online electronics store with product catalog and shopping features",
+        "tech": ["HTML5", "CSS3", "JavaScript", "E-commerce"],
+        "results": "Product showcase, Shopping cart",
+        "image": "/projects/elektron-dokon.jpg",
+        "liveUrl": "#",
+        "githubUrl": "https://github.com/M-Ali0447"
+      },
+      {
+        "id": "avto-travel",
+        "title": "Auto Travel - Travel Agency",
+        "category": "Web Design",
+        "description": "Travel agency website with booking system and tour information",
+        "tech": ["HTML5", "CSS3", "JavaScript", "Forms"],
+        "results": "Booking system, Modern design",
+        "image": "/projects/avto-travel.jpg",
+        "liveUrl": "#",
+        "githubUrl": "https://github.com/M-Ali0447"
+      },
+      {
+        "id": "ship",
+        "title": "Ship - Maritime Platform",
+        "category": "Landing Page",
+        "description": "Maritime services platform with interactive design",
+        "tech": ["HTML5", "CSS3", "JavaScript"],
+        "results": "Clean interface, Responsive",
+        "image": "/projects/ship.jpg",
+        "liveUrl": "#",
+        "githubUrl": "https://github.com/M-Ali0447"
+      }
+    ]
+  },
+  "services": {
+    "title": "My Services",
+    "subtitle": "Professional web development solutions",
+    "items": [
+      {
+        "id": "web",
+        "icon": "desktop",
+        "title": "Web Development",
+        "features": [
+          "Custom Website Design & Development",
+          "Responsive & Mobile-Friendly Websites",
+          "E-commerce Solutions",
+          "Landing Pages & Business Websites",
+          "Performance Optimization",
+          "Maintenance & Support"
+        ],
+        "cta": "View Projects"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Let's work together",
+    "info": {
+      "email": "tolqinboyevmuhammadali04@gmail.com",
+      "phone": "+998 91 234 56 78",
+      "address": "Uzbekistan",
+      "availability": "Available for projects"
+    },
+    "telegram": "M_0447",
+    "telegramUrl": "https://t.me/M_0447",
+    "form": {
+      "name": "Your Name",
+      "phone": "Phone Number",
+      "message": "Your Message",
+      "privacy": "I agree to privacy policy",
+      "submit": "Send Message"
+    },
+    "responseTime": "Response Time: Within 24 hours",
+    "confidentiality": "Confidentiality Guaranteed"
+  },
+  "testimonials": {
+    "title": "What Clients Say",
+    "subtitle": "Trusted by industry leaders",
+    "viewAll": "View All Testimonials",
+    "items": [
+      {
+        "name": "John Smith",
+        "role": "CEO, TechCorp Inc.",
+        "company": "TechCorp",
+        "text": "Amine transformed our digital presence completely. His attention to detail and technical expertise is unmatched. Our conversion rate increased by 250% within three months.",
+        "rating": 5,
+        "image": "/testimonials/john.jpg"
+      },
+      {
+        "name": "Sarah Johnson",
+        "role": "Marketing Director, BrandStudio",
+        "company": "BrandStudio",
+        "text": "The best investment we made this year. Professional, responsive, and incredibly talented. Highly recommend for any serious project.",
+        "rating": 5,
+        "image": "/testimonials/sarah.jpg"
+      },
+      {
+        "name": "Michael Chen",
+        "role": "Product Manager, StartupXYZ",
+        "company": "StartupXYZ",
+        "text": "Exceptional attention to detail and user experience. Amine delivered beyond our expectations and helped us launch on time.",
+        "rating": 5,
+        "image": "/testimonials/michael.jpg"
+      }
+    ]
+  },
+  "blog": {
+    "title": "Latest Insights",
+    "subtitle": "Thoughts on design and development",
+    "readBlog": "Read Blog",
+    "items": [
+      {
+        "title": "The Future of Web Development in 2024",
+        "excerpt": "Exploring emerging trends and technologies shaping the web development landscape",
+        "date": "Dec 15, 2024",
+        "readTime": "5 min read",
+        "image": "/blog/web-dev-2024.jpg"
+      },
+      {
+        "title": "UI/UX Trends That Actually Matter",
+        "excerpt": "Beyond the hype: design trends that improve user experience",
+        "date": "Dec 10, 2024",
+        "readTime": "7 min read",
+        "image": "/blog/ux-trends.jpg"
+      },
+      {
+        "title": "Optimizing Website Performance: A Complete Guide",
+        "excerpt": "Practical strategies to achieve lightning-fast load times",
+        "date": "Dec 5, 2024",
+        "readTime": "10 min read",
+        "image": "/blog/performance.jpg"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Building modern web solutions",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "© 2024 Muhammadali To'lqinboyev. All rights reserved.",
+    "github": "GitHub",
+    "viewProject": "View Project",
+    "close": "Close"
+  }
+}
