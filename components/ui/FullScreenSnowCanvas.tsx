@@ -14,7 +14,7 @@ interface Snowflake {
 export default function FullScreenSnowCanvas() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const snowflakesRef = useRef<Snowflake[]>([]);
-  const animationFrameRef = useRef<number>();
+  const animationFrameRef = useRef<number | undefined>(undefined);
   const [isEnabled, setIsEnabled] = useState(true);
 
   // Responsive snowflake count based on device

@@ -32,10 +32,10 @@ export default function Footer({ dictionary }: FooterProps) {
             className="mb-6"
           >
             <h3 className="text-2xl md:text-3xl font-bold bg-gradient-to-r from-blue-400 via-purple-500 to-pink-500 bg-clip-text text-transparent mb-2">
-              Portfolio
+              {dictionary?.footer?.title}
             </h3>
             <p className="text-gray-400 text-sm md:text-base">
-              Professional Web Developer | Full Stack Engineer
+              {dictionary?.footer?.subtitle}
             </p>
           </motion.div>
 
@@ -72,13 +72,13 @@ export default function Footer({ dictionary }: FooterProps) {
             className="space-y-3"
           >
             <p className="flex flex-wrap items-center justify-center gap-2 text-base md:text-lg">
-              <span className="text-gray-300">Yaratuvchi:</span>
+              <span className="text-gray-300">{dictionary?.footer?.creator}</span>
               <span className="text-white font-bold bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
-                Tulkinboyev Muhammadali
+                {dictionary?.footer?.creatorName}
               </span>
             </p>
             <p className="flex items-center justify-center gap-2 text-gray-400 text-sm md:text-base">
-              <FaHeart className="text-red-500 animate-pulse" /> bilan yaratildi
+              {dictionary?.footer?.madeWith} <FaHeart className="text-red-500 animate-pulse" />
             </p>
           </motion.div>
 
@@ -93,8 +93,8 @@ export default function Footer({ dictionary }: FooterProps) {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="text-gray-500 text-xs md:text-sm space-y-1"
           >
-            <p>© {currentYear} Muhammadali Portfolio. Barcha huquqlar himoyalangan.</p>
-            <p className="text-xs">Built with Next.js 16</p>
+            <p>© {currentYear} {dictionary?.footer?.creatorName}. {dictionary?.footer?.rights}.</p>
+            <p className="text-xs">{dictionary?.footer?.builtWith}</p>
           </motion.div>
         </div>
       </div>

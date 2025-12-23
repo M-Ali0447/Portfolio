@@ -9,7 +9,17 @@ export function middleware(request: NextRequest) {
     (locale) => pathname.startsWith(`/${locale}/`) || pathname === `/${locale}`
   );
 
-  if (pathnameHasLocale) return;
+  // If locale is present in URL, ensure it's valid and continue
+  if (pathnameHasLocale) {
+    // Get the locale from pathname
+    const locale = pathname.split('/')[1];
+
+    // Validate locale
+    if (locales.includes(locale as any)) {
+      // Valid locale - proceed normally
+      return NextResponse.next();
+    }
+  }
 
   // Redirect to default locale if no locale in pathname
   const locale = defaultLocale;
@@ -18,5 +28,5 @@ export function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ['/((?!api|_next/static|_next/image|images|favicon.ico).*)'],
+  matcher: ['/((?!api|_next/static|_next/image|images|favicon.ico|projects).*)'],
 };

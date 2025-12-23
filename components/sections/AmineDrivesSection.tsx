@@ -93,7 +93,7 @@ export default function AmineDrivesSection({ dictionary: AmineHeroSectionProps }
 
                   {/* Items List */}
                   <ul className="space-y-3">
-                    {column.items.map((item, itemIndex) => (
+                    {column.items.map((item: string, itemIndex: number) => (
                       <motion.li
                         key={itemIndex}
                         initial={{ opacity: 0, x: -20 }}

@@ -87,7 +87,7 @@ export default function Navigation({ lang, dictionary }: NavigationProps) {
             </Link>
             
             {/* Desktop Navigation with Enhanced Hover Effects */}
-            <nav className="hidden md:flex items-center space-x-2">
+            <nav className="hidden md:flex items-center space-x-1 lg:space-x-2">
               {navItems.map((item, index) => (
                 <motion.a
                   key={item.href}
@@ -95,11 +95,11 @@ export default function Navigation({ lang, dictionary }: NavigationProps) {
                   initial={{ opacity: 0, y: -20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.4, delay: index * 0.08 }}
-                  className="relative px-5 py-2.5 text-gray-300 hover:text-white transition-all duration-300 group/link"
+                  className="relative px-2 lg:px-5 py-2.5 text-gray-300 hover:text-white transition-all duration-300 group/link text-sm lg:text-base"
                 >
-                  <span className="relative z-10 font-semibold tracking-wide">{item.label}</span>
+                  <span className="relative z-10 font-semibold tracking-wide whitespace-nowrap">{item.label}</span>
                   {/* Gradient underline */}
-                  <span className="absolute bottom-1 left-3 right-3 h-[3px] bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 scale-x-0 group-hover/link:scale-x-100 transition-transform duration-400 origin-left rounded-full shadow-lg shadow-purple-500/50" />
+                  <span className="absolute bottom-1 left-1 right-1 lg:left-3 lg:right-3 h-[3px] bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 scale-x-0 group-hover/link:scale-x-100 transition-transform duration-400 origin-left rounded-full shadow-lg shadow-purple-500/50" />
                   {/* Background glow */}
                   <span className="absolute inset-0 bg-gradient-to-r from-blue-500/10 via-purple-500/10 to-pink-500/10 rounded-xl scale-0 group-hover/link:scale-100 transition-transform duration-300 blur-sm" />
                 </motion.a>

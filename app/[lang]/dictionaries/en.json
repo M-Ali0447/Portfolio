@@ -86,7 +86,13 @@
     }
   },
   "footer": {
+    "title": "Portfolio",
+    "subtitle": "Professional Web Developer | Full Stack Engineer",
+    "creator": "Creator:",
+    "creatorName": "Tulkinboyev Muhammadali",
+    "madeWith": "Made with",
     "rights": "All rights reserved",
+    "builtWith": "Built with Next.js 16",
     "snowToggle": "Toggle Snow"
   }
 }

@@ -86,7 +86,13 @@
     }
   },
   "footer": {
+    "title": "Portfolio",
+    "subtitle": "Professional Web Developer | Full Stack Engineer",
+    "creator": "Yaratuvchi:",
+    "creatorName": "To'lqinboyev Muhammadali",
+    "madeWith": "bilan yaratildi",
     "rights": "Barcha huquqlar himoyalangan",
+    "builtWith": "Next.js 16 bilan qurilgan",
     "snowToggle": "Qorni Yoqish/O'chirish"
   }
 }

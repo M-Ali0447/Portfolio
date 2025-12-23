@@ -14,9 +14,9 @@ export default function AboutSection({ dictionary }: AboutSectionProps) {
   const isInView = useInView(ref, { once: true, margin: '-100px' });
 
   const stats = [
-    { value: '2+', label: dictionary.about.yearsExperience },
-    { value: '10+', label: dictionary.about.projectsCompleted },
-    { value: '5+', label: dictionary.about.technologiesMastered },
+    { value: '2+', label: dictionary?.about?.yearsExperience || 'Years Experience' },
+    { value: '10+', label: dictionary?.about?.projectsCompleted || 'Projects Completed' },
+    { value: '5+', label: dictionary?.about?.technologiesMastered || 'Technologies Learned' },
   ];
 
   return (
@@ -32,7 +32,7 @@ export default function AboutSection({ dictionary }: AboutSectionProps) {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-            {dictionary.about.title}
+            {dictionary?.about?.title || 'About Me'}
           </h2>
           <div className="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto rounded-full" />
         </motion.div>
@@ -154,7 +154,7 @@ export default function AboutSection({ dictionary }: AboutSectionProps) {
             transition={{ duration: 0.8, delay: 0.4 }}
           >
             <p className="text-lg text-gray-300 mb-8 leading-relaxed">
-              {dictionary.about.description}
+              {dictionary?.about?.description || ''}
             </p>
 
             {/* Stats */}

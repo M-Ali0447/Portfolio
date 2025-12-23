@@ -69,9 +69,9 @@ export default function ContactSection({ dictionary }: ContactSectionProps) {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-            {dictionary.contact.title}
+            {dictionary?.contact?.title || "Contact"}
           </h2>
-          <p className="text-gray-400 text-lg">{dictionary.contact.subtitle}</p>
+          <p className="text-gray-400 text-lg">{dictionary?.contact?.subtitle || ""}</p>
           <div className="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto rounded-full mt-4" />
         </motion.div>
 

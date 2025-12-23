@@ -43,9 +43,9 @@ export default function SkillsSection({ dictionary }: SkillsSectionProps) {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-            {dictionary.skills.title}
+            {dictionary?.skills?.title || "Skills"}
           </h2>
-          <p className="text-gray-400 text-lg">{dictionary.skills.subtitle}</p>
+          <p className="text-gray-400 text-lg">{dictionary?.skills?.subtitle || ""}</p>
           <div className="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto rounded-full mt-4" />
         </motion.div>
 

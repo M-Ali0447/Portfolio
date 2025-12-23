@@ -5,6 +5,9 @@ import { useEffect, useState } from 'react';
 import Image from 'next/image';
 import { HiArrowDown } from 'react-icons/hi';
 import { FaGithub } from 'react-icons/fa';
+import dynamic from 'next/dynamic';
+
+const HeaderSnowfall = dynamic(() => import('@/components/ui/HeaderSnowfall'), { ssr: false });
 
 interface HeroSectionProps {
   dictionary: any;
@@ -17,7 +20,7 @@ export default function HeroSection({ dictionary }: HeroSectionProps) {
   const [typingSpeed, setTypingSpeed] = useState(150);
 
   const titles = [
-    dictionary.hero.title,
+    dictionary?.hero?.title || "Developer",
     'Web Developer',
     'UI/UX Designer',
     'Problem Solver',
@@ -48,37 +51,13 @@ export default function HeroSection({ dictionary }: HeroSectionProps) {
     return () => clearTimeout(timer);
   }, [text, isDeleting, loopNum, titles, typingSpeed]);
 
-  // Particle background effect
-  const particles = Array.from({ length: 50 }, (_, i) => ({
-    id: i,
-    x: Math.random() * 100,
-    y: Math.random() * 100,
-    duration: Math.random() * 20 + 10,
-  }));
-
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
+      {/* Realistic Snow Animation */}
+      <HeaderSnowfall />
+
       {/* Animated Background */}
       <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900">
-        {particles.map((particle) => (
-          <motion.div
-            key={particle.id}
-            className="absolute w-1 h-1 bg-white rounded-full"
-            style={{
-              left: `${particle.x}%`,
-              top: `${particle.y}%`,
-            }}
-            animate={{
-              y: [0, -30, 0],
-              opacity: [0, 1, 0],
-            }}
-            transition={{
-              duration: particle.duration,
-              repeat: Infinity,
-              ease: 'easeInOut',
-            }}
-          />
-        ))}
       </div>
 
       {/* Content */}
@@ -94,7 +73,7 @@ export default function HeroSection({ dictionary }: HeroSectionProps) {
             transition={{ delay: 0.2 }}
             className="text-xl md:text-2xl text-blue-400 mb-4"
           >
-            {dictionary.hero.greeting}
+            {dictionary?.hero?.greeting || "Hello"}
           </motion.p>
 
           <motion.h1
@@ -103,7 +82,7 @@ export default function HeroSection({ dictionary }: HeroSectionProps) {
             transition={{ delay: 0.3, type: 'spring' }}
             className="text-5xl md:text-7xl font-bold text-white mb-4"
           >
-            {dictionary.hero.name}
+            {dictionary?.hero?.name || ""}
           </motion.h1>
 
           <motion.div
@@ -122,7 +101,7 @@ export default function HeroSection({ dictionary }: HeroSectionProps) {
             transition={{ delay: 0.7 }}
             className="text-lg md:text-xl text-gray-300 mb-8 max-w-2xl mx-auto"
           >
-            {dictionary.hero.subtitle}
+            {dictionary?.hero?.subtitle || ""}
           </motion.p>
 
           <motion.div
@@ -140,7 +119,7 @@ export default function HeroSection({ dictionary }: HeroSectionProps) {
               whileTap={{ scale: 0.95 }}
             >
               <FaGithub className="text-xl" />
-              {dictionary.hero.cta.cv}
+              {dictionary?.hero?.cta?.cv || 'View GitHub'}
             </motion.a>
 
             <motion.a
@@ -149,23 +128,8 @@ export default function HeroSection({ dictionary }: HeroSectionProps) {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
-              {dictionary.hero.cta.projects}
+              {dictionary?.hero?.cta?.projects || 'View Projects'}
             </motion.a>
-          </motion.div>
-        </motion.div>
-
-        {/* Scroll Indicator */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 1.5 }}
-          className="absolute bottom-10 left-1/2 transform -translate-x-1/2"
-        >
-          <motion.div
-            animate={{ y: [0, 10, 0] }}
-            transition={{ duration: 1.5, repeat: Infinity }}
-          >
-            <HiArrowDown className="text-white text-3xl" />
           </motion.div>
         </motion.div>
       </div>

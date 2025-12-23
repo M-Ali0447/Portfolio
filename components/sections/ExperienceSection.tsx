@@ -13,7 +13,7 @@ export default function ExperienceSection({ dictionary }: ExperienceSectionProps
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: '-100px' });
 
-  const experiences = dictionary.experience.items;
+  const experiences = dictionary?.experience?.items || [];
 
   return (
     <section className="py-20 bg-slate-800 relative overflow-hidden">
@@ -28,9 +28,9 @@ export default function ExperienceSection({ dictionary }: ExperienceSectionProps
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-            {dictionary.experience.title}
+            {dictionary?.experience?.title || "Experience"}
           </h2>
-          <p className="text-gray-400 text-lg">{dictionary.experience.subtitle}</p>
+          <p className="text-gray-400 text-lg">{dictionary?.experience?.subtitle || ""}</p>
           <div className="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto rounded-full mt-4" />
         </motion.div>
 
@@ -39,7 +39,7 @@ export default function ExperienceSection({ dictionary }: ExperienceSectionProps
           <div className="absolute left-1/2 transform -translate-x-1/2 w-0.5 h-full bg-gradient-to-b from-blue-500 to-purple-600 hidden md:block" />
 
           <div className="space-y-12">
-            {experiences.map((exp, index) => (
+            {experiences.map((exp: any, index: number) => (
               <motion.div
                 key={index}
                 initial={{ opacity: 0, x: index % 2 === 0 ? -50 : 50 }}

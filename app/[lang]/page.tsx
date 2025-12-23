@@ -7,7 +7,6 @@ const Navigation = dynamic(() => import('@/components/ui/Navigation'));
 const HeroSection = dynamic(() => import('@/components/sections/HeroSection'));
 const AboutSection = dynamic(() => import('@/components/sections/AboutSection'));
 const ProjectsSection = dynamic(() => import('@/components/sections/ProjectsSection'));
-const RealisticSnow = dynamic(() => import('@/components/ui/RealisticSnow'));
 
 // Client-only components loaded dynamically (below the fold)
 const SkillsSection = dynamic(() => import('@/components/sections/SkillsSection'), {
@@ -33,14 +32,20 @@ type PageProps = {
 };
 
 export default async function Home({ params }: PageProps) {
-  const { lang } = await params as { lang: Locale };
+  const resolvedParams = await params;
+  const lang = (resolvedParams.lang || 'en') as Locale;
+
+  // Get dictionary for the current locale
   const dictionary = await getDictionary(lang);
+
+  // Validate dictionary loaded
+  if (!dictionary || !dictionary.hero) {
+    console.error('Dictionary failed to load for locale:', lang);
+    throw new Error(`Failed to load dictionary for locale: ${lang}`);
+  }
 
   return (
     <>
-      {/* Haqiqiy qor animatsiyasi */}
-      <RealisticSnow />
-
       {/* <PerformanceMonitor /> */}
       <Navigation lang={lang} dictionary={dictionary} />
       {/* Main content */}

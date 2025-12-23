@@ -119,9 +119,9 @@ export default function SkillsSection({ dictionary }: SkillsSectionProps) {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-            {dictionary.skills.title}
+            {dictionary?.skills?.title || "Skills"}
           </h2>
-          <p className="text-gray-400 text-lg">{dictionary.skills.subtitle}</p>
+          <p className="text-gray-400 text-lg">{dictionary?.skills?.subtitle || ""}</p>
           <div className="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto rounded-full mt-4" />
         </motion.div>
 
@@ -135,7 +135,7 @@ export default function SkillsSection({ dictionary }: SkillsSectionProps) {
               transition={{ duration: 0.8, delay: 0.2 }}
             >
               <h3 className="text-3xl font-bold text-white mb-8 text-center bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
-                {dictionary.skills.categories.frontend}
+                {dictionary?.skills?.categories?.frontend || "Frontend"}
               </h3>
               <div className="grid grid-cols-2 gap-6">
                 {skills.frontend.map((skill, index) => renderSkillCard(skill, index, 0.3))}
@@ -149,7 +149,7 @@ export default function SkillsSection({ dictionary }: SkillsSectionProps) {
               transition={{ duration: 0.8, delay: 0.4 }}
             >
               <h3 className="text-3xl font-bold text-white mb-8 text-center bg-gradient-to-r from-green-400 to-emerald-400 bg-clip-text text-transparent">
-                {dictionary.skills.categories.backend}
+                {dictionary?.skills?.categories?.backend || "Backend"}
               </h3>
               <div className="grid grid-cols-2 gap-6">
                 {skills.backend.map((skill, index) => renderSkillCard(skill, index, 0.5))}
@@ -164,7 +164,7 @@ export default function SkillsSection({ dictionary }: SkillsSectionProps) {
             transition={{ duration: 0.8, delay: 0.6 }}
           >
             <h3 className="text-3xl font-bold text-white mb-8 text-center bg-gradient-to-r from-orange-400 to-pink-400 bg-clip-text text-transparent">
-              {dictionary.skills.categories.tools}
+              {dictionary?.skills?.categories?.tools || "Tools"}
             </h3>
             <div className="grid grid-cols-2 md:grid-cols-2 gap-6 max-w-2xl mx-auto">
               {skills.tools.map((skill, index) => renderSkillCard(skill, index, 0.7))}

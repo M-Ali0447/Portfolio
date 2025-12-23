@@ -24,10 +24,14 @@ type LayoutProps = {
 };
 
 export default async function RootLayout({ children, params }: LayoutProps) {
-  const { lang } = await params as { lang: Locale };
-  
+  const resolvedParams = await params;
+  const lang = (resolvedParams.lang || 'en') as Locale;
+
+  // Validate locale
+  const validLocale = locales.includes(lang) ? lang : 'en';
+
   return (
-    <html lang={lang} className="scroll-smooth">
+    <html lang={validLocale} className="scroll-smooth">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="dns-prefetch" href="https://fonts.googleapis.com" />

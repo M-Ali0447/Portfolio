@@ -20,7 +20,7 @@ interface Snowflake {
 export default function RealisticSnowAnimation() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const snowflakesRef = useRef<Snowflake[]>([]);
-  const animationFrameRef = useRef<number>();
+  const animationFrameRef = useRef<number | undefined>(undefined);
   const mouseRef = useRef({ x: 0, y: 0, active: false });
   const [isActive, setIsActive] = useState(true);
   const [showControls, setShowControls] = useState(false);

@@ -18,9 +18,21 @@ const amineDictionaries = {
  * - First call: loads and caches
  * - Subsequent calls: instant retrieval from cache
  * - Target: <100ms language switching
+ * - Fallback to English if locale not found
  */
 export const getDictionary = async (locale: Locale) => {
-  return dictionaryCache.get(locale, dictionaries[locale]);
+  try {
+    const dict = await dictionaryCache.get(locale, dictionaries[locale]);
+    if (!dict) {
+      console.warn(`Dictionary not found for locale: ${locale}, falling back to English`);
+      return dictionaryCache.get('en', dictionaries['en']);
+    }
+    return dict;
+  } catch (error) {
+    console.error(`Error loading dictionary for locale: ${locale}`, error);
+    // Fallback to English
+    return dictionaryCache.get('en', dictionaries['en']);
+  }
 };
 
 /**

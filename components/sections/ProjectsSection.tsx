@@ -1,10 +1,9 @@
 'use client';
 
 import { motion, AnimatePresence } from 'framer-motion';
-import { useState, useRef } from 'react';
+import { useRef } from 'react';
 import { useInView } from 'framer-motion';
-import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa';
-import { HiX } from 'react-icons/hi';
+import { FaGithub } from 'react-icons/fa';
 
 interface ProjectsSectionProps {
   dictionary: any;
@@ -23,7 +22,6 @@ interface Project {
 export default function ProjectsSection({ dictionary }: ProjectsSectionProps) {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: '-100px' });
-  const [expandedProject, setExpandedProject] = useState<number | null>(null);
 
   // Real projects data
   const projects: Project[] = [
@@ -34,57 +32,52 @@ export default function ProjectsSection({ dictionary }: ProjectsSectionProps) {
       technologies: ['HTML5', 'CSS3', 'JavaScript', 'AI Integration'],
       category: 'AI & Tools',
       demoUrl: '/projects/AgroYordam.html',
-      githubUrl: 'https://github.com/M-Ali0447/agroyordam',
+      githubUrl: 'https://github.com/M-Ali0447/AgroYordam',
     },
     {
       id: 2,
-      title: 'AutoTravel',
-      description: 'Premium car rental and travel adventure platform. Browse luxury vehicles, plan road trips, and book amazing automotive experiences.',
-      
-      technologies: ['HTML5', 'CSS3', 'JavaScript', 'Responsive Design'],
-      category: 'Travel & Tourism',
-      demoUrl: '/projects/autotravel.html',
-      githubUrl: 'https://github.com/M-Ali0447/autotravel',
+      title: 'CleanPro',
+      description: 'Professional cleaning services platform. Book home cleaning, office maintenance, and specialized cleaning services with ease.',
+      technologies: ['HTML5', 'CSS3', 'JavaScript', 'Service Booking'],
+      category: 'Services',
+      demoUrl: '#',
+      githubUrl: 'https://github.com/M-Ali0447/CleanPro',
     },
     {
       id: 3,
       title: 'ElektroTexnika',
       description: 'Modern e-commerce platform for electronic devices and appliances. Features product catalog, shopping cart, and secure checkout.',
-      
       technologies: ['HTML5', 'CSS3', 'E-commerce'],
       category: 'E-commerce',
       demoUrl: '/projects/elektron-dokon.html',
-      githubUrl: 'https://github.com/M-Ali0447/elektrotexnika',
+      githubUrl: 'https://github.com/M-Ali0447/electron-shop',
     },
     {
       id: 4,
-      title: "O'yinchoqlar Do'koni",
-      description: 'Online toy store specializing in soft toys and children\'s products. Beautiful product showcase with detailed information.',
-      
-      technologies: ['HTML5', 'CSS3', 'Product Catalog'],
-      category: 'E-commerce',
-      demoUrl: '/projects/oyinchoqlar.html',
-      githubUrl: 'https://github.com/M-Ali0447/oyinchoqlar',
+      title: "Synergy",
+      description: 'Educational management system for teachers. View class schedules, manage student attendance, track student information, and monitor academic progress in one platform.',
+      technologies: ['HTML5', 'CSS3', 'JavaScript', 'Student Management'],
+      category: 'Education',
+      demoUrl: '#',
+      githubUrl: 'https://github.com/M-Ali0447/synergy',
     },
     {
       id: 5,
       title: 'Premium Ship Travel',
       description: 'Luxury cruise and yacht booking platform. Explore premium maritime adventures and book unforgettable sea voyages.',
-      
       technologies: ['HTML5', 'CSS3', 'Booking System'],
       category: 'Travel & Tourism',
       demoUrl: '/projects/ship.html',
-      githubUrl: 'https://github.com/M-Ali0447/ship-travel',
+      githubUrl: 'https://github.com/M-Ali0447/ship-site',
     },
     {
       id: 6,
       title: 'Event Calendar',
       description: 'Interactive event management system. Create, manage, and discover local events with a beautiful calendar interface.',
-      
       technologies: ['HTML5', 'CSS3', 'JavaScript', 'Calendar API'],
       category: 'AI & Tools',
       demoUrl: '/projects/calendar.html',
-      githubUrl: 'https://github.com/M-Ali0447/event-calendar',
+      githubUrl: 'https://github.com/M-Ali0447/-',
     },
   ];
 
@@ -102,9 +95,9 @@ export default function ProjectsSection({ dictionary }: ProjectsSectionProps) {
           className="text-center mb-12"
         >
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-            {dictionary.projects.title}
+            {dictionary?.projects?.title || "Projects"}
           </h2>
-          <p className="text-gray-400 text-lg">{dictionary.projects.subtitle}</p>
+          <p className="text-gray-400 text-lg">{dictionary?.projects?.subtitle || ""}</p>
           <div className="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto rounded-full mt-4" />
         </motion.div>
 
@@ -116,23 +109,28 @@ export default function ProjectsSection({ dictionary }: ProjectsSectionProps) {
         >
           <AnimatePresence>
             {projects.map((project, index) => (
-              <motion.div
+              <motion.a
                 key={project.id}
+                href={project.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 layout
                 initial={{ opacity: 0, scale: 0.8 }}
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.8 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="group relative cursor-pointer"
-                onClick={() => setExpandedProject(expandedProject === project.id ? null : project.id)}
+                className="group relative cursor-pointer block"
               >
                 {/* Glassmorphism Card */}
-                <div className="relative overflow-hidden rounded-2xl bg-white/5 backdrop-blur-md border border-white/10 hover:border-white/30 transition-all duration-300 h-full">
+                <div className="relative overflow-hidden rounded-2xl bg-white/5 backdrop-blur-md border border-white/10 hover:border-blue-500/50 transition-all duration-300 h-full hover:scale-105 hover:shadow-2xl hover:shadow-blue-500/20">
                   <div className="p-6">
-                    <h3 className="text-xl font-bold text-white mb-2 group-hover:text-blue-400 transition-colors">
-                      {project.title}
-                    </h3>
-                    <p className="text-gray-400 text-sm mb-4 line-clamp-2">
+                    <div className="flex items-start justify-between mb-2">
+                      <h3 className="text-xl font-bold text-white group-hover:text-blue-400 transition-colors">
+                        {project.title}
+                      </h3>
+                      <FaGithub className="text-gray-400 group-hover:text-blue-400 transition-colors text-xl flex-shrink-0 ml-2" />
+                    </div>
+                    <p className="text-gray-400 text-sm mb-4 line-clamp-3">
                       {project.description}
                     </p>
 
@@ -146,62 +144,23 @@ export default function ProjectsSection({ dictionary }: ProjectsSectionProps) {
                           {tech}
                         </span>
                       ))}
+                      {project.technologies.length > 3 && (
+                        <span className="px-3 py-1 text-xs rounded-full bg-purple-500/20 text-purple-300 border border-purple-500/30">
+                          +{project.technologies.length - 3}
+                        </span>
+                      )}
                     </div>
                   </div>
 
                   {/* Hover Overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                    <span className="text-white font-semibold">
-                      {dictionary.projects.viewDetails}
-                    </span>
+                  <div className="absolute inset-0 bg-gradient-to-t from-blue-900/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-6">
+                    <div className="flex items-center gap-2 text-white font-semibold">
+                      <FaGithub className="text-xl" />
+                      <span>{dictionary.projects.sourceCode}</span>
+                    </div>
                   </div>
                 </div>
-
-                {/* Expanded Details */}
-                <AnimatePresence>
-                  {expandedProject === project.id && (
-                    <motion.div
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: 'auto', opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.3 }}
-                      className="overflow-hidden"
-                    >
-                      <div className="mt-4 p-4 bg-slate-800/50 rounded-lg border border-white/10">
-                        <p className="text-gray-300 mb-4 leading-relaxed">
-                          {project.description}
-                        </p>
-
-                        <div className="mb-4">
-                          <h4 className="text-white font-semibold mb-2">
-                            {dictionary.projects.technologies}
-                          </h4>
-                          <div className="flex flex-wrap gap-2">
-                            {project.technologies.map((tech) => (
-                              <span
-                                key={tech}
-                                className="px-3 py-1 rounded-lg bg-blue-500/20 text-blue-300 border border-blue-500/30"
-                              >
-                                {tech}
-                              </span>
-                            ))}
-                          </div>
-                        </div>
-
-                        <div className="flex gap-4">
-                          <a
-                            href={project.githubUrl}
-                            className="flex-1 px-4 py-2 rounded-lg bg-white/10 backdrop-blur-md border border-white/20 text-white font-semibold text-center hover:bg-white/20 transition-colors flex items-center justify-center gap-2"
-                          >
-                            <FaGithub />
-                            {dictionary.projects.sourceCode}
-                          </a>
-                        </div>
-                      </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
-              </motion.div>
+              </motion.a>
             ))}
           </AnimatePresence>
         </motion.div>

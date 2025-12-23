@@ -12,13 +12,13 @@ interface AmineFeaturedWorkProps {
 export default function AmineFeaturedWork({ dictionary }: AmineFeaturedWorkProps) {
   const projects = dictionary.projects;
   const [activeFilter, setActiveFilter] = useState('All');
-  const [selectedProject, setSelectedProject] = useState(null);
+  const [selectedProject, setSelectedProject] = useState<any>(null);
 
-  const filteredProjects = activeFilter === 'All' 
-    ? projects.items 
+  const filteredProjects = activeFilter === 'All'
+    ? projects.items
     : projects.items.filter((project: any) => project.category === activeFilter);
 
-  const openModal = (project) => setSelectedProject(project);
+  const openModal = (project: any) => setSelectedProject(project);
   const closeModal = () => setSelectedProject(null);
 
   return (

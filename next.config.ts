@@ -24,6 +24,9 @@ const nextConfig: NextConfig = {
     optimizePackageImports: ['framer-motion', 'react-icons'],
   },
 
+  // Allow network access from local devices (for mobile testing)
+  allowedDevOrigins: ['10.242.217.199'],
+
   // Production optimizations
   reactStrictMode: true,
   poweredByHeader: false,
