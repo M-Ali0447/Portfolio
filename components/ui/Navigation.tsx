@@ -26,20 +26,28 @@ export default function Navigation({ lang, dictionary }: NavigationProps) {
   }, []);
 
   const changeLanguage = (newLang: Locale) => {
+    if (typeof window === 'undefined') return;
     const scrollPosition = window.scrollY;
-    router.push(`/${newLang}`);
+    const currentPath = window.location.pathname;
+    const pathSegments = currentPath.split('/').filter(Boolean);
+
+    // Remove current language from path if exists
+    const pathWithoutLang = pathSegments.slice(1).join('/');
+    const newPath = `/${newLang}${pathWithoutLang ? '/' + pathWithoutLang : ''}`;
+
+    router.push(newPath);
     setTimeout(() => {
       window.scrollTo({ top: scrollPosition, behavior: 'instant' });
     }, 100);
   };
 
   const navItems = [
-    { href: '#home', label: dictionary.nav.home },
-    { href: '#about', label: dictionary.nav.about },
-    { href: '#projects', label: dictionary.nav.projects },
-    { href: '#skills', label: dictionary.nav.skills },
-    { href: '#experience', label: dictionary.nav.experience || "Ta'lim va Tajriba" },
-    { href: '#contact', label: dictionary.nav.contact },
+    { href: '#home', label: dictionary?.nav?.home || 'Home' },
+    { href: '#about', label: dictionary?.nav?.about || 'About' },
+    { href: '#projects', label: dictionary?.nav?.projects || 'Projects' },
+    { href: '#skills', label: dictionary?.nav?.skills || 'Skills' },
+    { href: '#experience', label: dictionary?.nav?.experience || 'Experience' },
+    { href: '#contact', label: dictionary?.nav?.contact || 'Contact' },
   ];
 
   return (

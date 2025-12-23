@@ -7,12 +7,6 @@ const dictionaries = {
   ru: () => import('./ru.json').then((module) => module.default),
 };
 
-const amineDictionaries = {
-  en: () => import('./amine-en.json').then((module) => module.default),
-  uz: () => import('./amine-en.json').then((module) => module.default),
-  ru: () => import('./amine-en.json').then((module) => module.default),
-};
-
 /**
  * Get dictionary with caching for optimal performance
  * - First call: loads and caches
@@ -33,13 +27,6 @@ export const getDictionary = async (locale: Locale) => {
     // Fallback to English
     return dictionaryCache.get('en', dictionaries['en']);
   }
-};
-
-/**
- * Get Amine dictionary with caching
- */
-export const getAmineDictionary = async (locale: Locale) => {
-  return dictionaryCache.get(locale, amineDictionaries[locale]);
 };
 
 /**

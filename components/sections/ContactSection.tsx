@@ -143,7 +143,7 @@ export default function ContactSection({ dictionary }: ContactSectionProps) {
               <div>
                 <input
                   type="text"
-                  placeholder={dictionary.contact.form.name}
+                  placeholder={dictionary?.contact?.form?.name || 'Your Name'}
                   value={formData.name}
                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                   required
@@ -154,7 +154,7 @@ export default function ContactSection({ dictionary }: ContactSectionProps) {
               <div>
                 <input
                   type="tel"
-                  placeholder={dictionary.contact.form.phone}
+                  placeholder={dictionary?.contact?.form?.phone || 'Your Phone'}
                   value={formData.phone}
                   onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                   required
@@ -164,7 +164,7 @@ export default function ContactSection({ dictionary }: ContactSectionProps) {
 
               <div>
                 <textarea
-                  placeholder={dictionary.contact.form.message}
+                  placeholder={dictionary?.contact?.form?.message || 'Your Message'}
                   value={formData.message}
                   onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                   required
@@ -181,8 +181,8 @@ export default function ContactSection({ dictionary }: ContactSectionProps) {
                 whileTap={{ scale: status === 'sending' ? 1 : 0.98 }}
               >
                 {status === 'sending'
-                  ? dictionary.contact.form.sending
-                  : dictionary.contact.form.send}
+                  ? (dictionary?.contact?.form?.sending || 'Sending...')
+                  : (dictionary?.contact?.form?.send || 'Send Message')}
               </motion.button>
 
               {status === 'success' && (
@@ -191,7 +191,7 @@ export default function ContactSection({ dictionary }: ContactSectionProps) {
                   animate={{ opacity: 1, y: 0 }}
                   className="text-green-400 text-center"
                 >
-                  {dictionary.contact.form.success}
+                  {dictionary?.contact?.form?.success || 'Message sent successfully!'}
                 </motion.p>
               )}
 
@@ -201,7 +201,7 @@ export default function ContactSection({ dictionary }: ContactSectionProps) {
                   animate={{ opacity: 1, y: 0 }}
                   className="text-red-400 text-center"
                 >
-                  {dictionary.contact.form.error}
+                  {dictionary?.contact?.form?.error || 'Failed to send message.'}
                 </motion.p>
               )}
             </form>
